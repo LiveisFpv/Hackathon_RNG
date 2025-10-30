@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+scipy
+feedparser
+requests
+python-multipart
